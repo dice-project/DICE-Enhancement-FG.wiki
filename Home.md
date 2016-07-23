@@ -24,10 +24,11 @@ cd DICE-Enhancement-FG/trunk/
 ```
 You can run a demo of the estimation routines using
 ```
-./bin/run_dicefg.sh _matlabfolder_ ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_est.xml
 ```
+where <MCR_FOLDER> needs to be replaced with the installation folder of the MCR; more details can be found in the _readme.txt_ file under the _bin\_ folder.
 Similarly, a demo for the fitting routines is run using
 ```
-./bin/run_dicefg.sh _matlabfolder_ ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_est.xml
 ```
 

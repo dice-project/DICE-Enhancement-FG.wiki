@@ -62,4 +62,4 @@ Input data files are specified either using JSON files (.json extension) or MATL
 * **Resource dataset**: measurements associated to a given resource, e.g., utilization at VM 1. 
 * **Graph dataset**: measurements arising to a network of connected resources, e.g., end-to-end latency in distributed application.
 
-The easiest way to specify each dataset is a MATLAB cell array. However, users without a MATLAB license can either use GNU octave or specify the dataset using JSON.
+The easiest way to specify each dataset is a MATLAB cell array. However, users without a MATLAB license can either use [[GNU octave | https://www.gnu.org/software/octave/]] or specify the dataset using JSON.

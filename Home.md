@@ -16,7 +16,6 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 * **DICE-FG Analyzer**: The DICE-FG Analyzer executes the statistical methods necessary to obtain the estimates of the performance models parameters, relying on the monitoring information available on the input files. 
 * **DICE-FG Actuator**: The DICE-FG Actuator updates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
 
-
 ## Prerequisites
 * Ubuntu 12.04 or later.
 * [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR), version 7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
@@ -37,6 +36,11 @@ Similarly, a demo for the fitting routines is run using
 ```
 ./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
+## Estimation algorithms
+
+* Complete Information (**est-ci**): Estimation of mean execution times (service demand) based on the method proposed in "Juan F. Pérez, Giuliano Casale, Sergio Pacheco-Sanchez: Estimating Computational Requirements in Multi-Threaded Applications. IEEE Trans. Software Eng. 41(3): 264-278 (2015)"
+
+* Utilization-based regression (**est_ubr**):  Estimation of mean execution times (service demand) based on utilization-based linear regression of average throughput against resource utilization.
 
 ## Defining a new analysis
 DICE-FG analyses are entirely specified using a **XML configuration file** provided in input to run_dicefg.sh script. The general structure of the configuration file is as follows

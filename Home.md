@@ -30,6 +30,6 @@ where <MCR_FOLDER> needs to be replaced with the installation folder of the MCR;
 
 Similarly, a demo for the fitting routines is run using
 ```
-./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
 

@@ -49,4 +49,4 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
     </metric>
 </DICE-FG>
 ```
-where '...' need to be replaced by concrete values. A list of parameters can be found in [[DICE deliverable D4.5|www.dice-h2020.eu/deliverables/]].
+where '...' need to be replaced by concrete values. A list of parameters can be found in [[DICE deliverable D4.5|http://www.dice-h2020.eu/deliverables/]].

@@ -60,4 +60,4 @@ Once the XML configuration file is created, the *run_dicefg.sh* script can be ru
 
 Input data files are specified either using JSON files (.json extension) or MATLAB's files (.mat extension). Two kind of datasets can be provided in input to FG:
 * **Resource data**: measurements associated to a given resource, e.g., CPU utilization at server 1. 
-* **Graph data**: measurements associated to a connected set of resources, e.g., end-to-end latency in distributed application.
+* **Graph data**: measurements arising to a network of connected resources, e.g., end-to-end latency in distributed application.

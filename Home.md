@@ -22,13 +22,12 @@ First of all let's checkout DICE-FG and get into the main directory:
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/
 ```
-FG comes with some sample instances. You can run a demo of the estimation routines using
+You can run a demo of the estimation routines using
 ```
-./bin/run_dicefg.sh /data/matlab2012a/ ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh _matlabfolder_ ./regression/test1/configuration_test_est.xml
 ```
-
-Instead the fitting routines are demonstrated using
+Similarly, a demo for the fitting routines is run using
 ```
-./bin/run_dicefg.sh /data/matlab2012a/ ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh _matlabfolder_ ./regression/test1/configuration_test_est.xml
 ```
 

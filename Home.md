@@ -36,12 +36,6 @@ Similarly, a demo for the fitting routines is run using
 ```
 ./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
-## Estimation algorithms
-
-* Complete Information (**est-ci**): Estimation of mean execution times (service demand) based on the method proposed in "Juan F. Pérez, Giuliano Casale, Sergio Pacheco-Sanchez: Estimating Computational Requirements in Multi-Threaded Applications. IEEE Trans. Software Eng. 41(3): 264-278 (2015)"
-
-* Utilization-based regression (**est_ubr**):  Estimation of mean execution times (service demand) based on utilization-based linear regression of average throughput against resource utilization.
-
 ## Defining a new analysis
 DICE-FG analyses are entirely specified using a **XML configuration file** provided in input to run_dicefg.sh script. The general structure of the configuration file is as follows
 ```

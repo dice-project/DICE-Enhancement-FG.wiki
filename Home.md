@@ -14,10 +14,21 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 
 ## Pre-requisites
 * Ubuntu 12.04 or later.
-* Matlab Compiler Runtime (MCR), v7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
+* [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR), version 7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
 
 ## Getting started
-You can get started FG using this command:
+First of all let's checkout DICE-FG and get into the main directory:
 ```
-ls 
+svn co https://github.com/dice-project/DICE-Enhancement-FG
+cd DICE-Enhancement-FG/trunk/
 ```
+FG comes with some sample instances. You can run a demo of the estimation routines using
+```
+./bin/run_dicefg.sh /data/matlab2012a/ ./regression/test1/configuration_test_est.xml
+```
+
+Instead the fitting routines are demonstrated using
+```
+./bin/run_dicefg.sh /data/matlab2012a/ ./regression/test1/configuration_test_est.xml
+```
+

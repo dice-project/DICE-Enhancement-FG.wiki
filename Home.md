@@ -33,7 +33,7 @@ Similarly, a demo for the fitting routines is run using
 ./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
 
-## Creating a new analysis
+## Defining a new analysis
 DICE-FG analyses are entirely specified using a **XML configuration file** provided in input to run_dicefg.sh script. The general structure of the configuration file is as follows
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -56,3 +56,4 @@ Once the XML configuration file is created, the *run_dicefg.sh* script can be ru
 ./bin/run_dicefg.sh <MCR_FOLDER> config.xml
 ```
 
+## Creating an input data file

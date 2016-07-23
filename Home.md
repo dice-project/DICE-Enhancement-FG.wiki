@@ -14,4 +14,4 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 
 ## Pre-requisites
 
-The FG module requires the Matlab Compiler Runtime (MCR), a royalty-free runtime that does _not_ require owning a Matlab license. Detailed instructions on installation and MCR version to use are provided under the [[bin\readme.txt|bin\readme.txt]] file.  
+The FG module requires the Matlab Compiler Runtime (MCR), a royalty-free runtime that does _not_ require owning a Matlab license. Detailed instructions on installation and MCR version to use are provided under the [bin\readme.txt](bin\readme.txt) file.  

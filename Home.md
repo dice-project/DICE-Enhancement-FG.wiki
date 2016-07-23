@@ -52,7 +52,7 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
     </metric>
 </DICE-FG>
 ```
-where '...' need to be replaced by concrete values. A list of parameters and their permitted values can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
+where '...' need to be replaced by concrete values. A list of parameters and their possible values can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 
 Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
 ```

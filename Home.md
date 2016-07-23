@@ -33,7 +33,7 @@ Similarly, a demo for the fitting routines is run using
 ./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
 
-## Specifying a new analysis
+## Creating a new analysis
 DICE-FG analyses are entirely specified using a **XML configuration file** provided in input to run_dicefg.sh script. The general structure of the configuration file is as follows
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -43,15 +43,20 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
         <method>...</method>
         <parameter name='...' value='...' />
     </metric>
-...
     <metric>
-...
+        ...
+    </metric>
+    ...
+    <metric>
+        ...
     </metric>
 </DICE-FG>
 ```
-
-
-| Name | Description |
+where '...' need to be replaced by concrete values. The following table specifies the allowed parameter values:
+| Parameter Name | Description |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| verbose | Controls the verbose level of the tool, allowed values:
+* 0: silent
+* 1: normal
+* 2: debug
+|

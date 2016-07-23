@@ -1,4 +1,4 @@
-# DICE Enhancement Tools - Filling-the-Gap Module
+# DICE Enhancement Tools - FG Module
 
 ## Introduction
 The Filling-the-Gap (FG) module of the DICE Enhancement Tool is designed to achieve the following objectives:

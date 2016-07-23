@@ -13,5 +13,11 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 * **DICE-FG Actuator**: The DICE-FG Actuator updates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
 
 ## Pre-requisites
+* Ubuntu 12.04 or later.
+* Matlab Compiler Runtime (MCR), v7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
 
-The FG module requires the Matlab Compiler Runtime (MCR), a royalty-free runtime that does _not_ require owning a Matlab license. Detailed instructions on installation and MCR version to use are provided under the [bin\readme.txt](bin\readme.txt) file.  
+## Getting started
+You can get started FG using this command:
+```
+ls 
+```

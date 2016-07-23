@@ -43,9 +43,6 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
         <method>...</method>
         <parameter name='...' value='...' />
     </metric>
-    <metric>
-        ...
-    </metric>
     ...
     <metric>
         ...

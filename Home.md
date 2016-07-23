@@ -51,4 +51,8 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 ```
 where '...' need to be replaced by concrete values. A list of parameters and their permitted values can be found in [[DICE deliverable D4.5|http://www.dice-h2020.eu/deliverables/]].
 
-Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown above to carry out the FG analysis. 
+Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
+```
+./bin/run_dicefg.sh <MCR_FOLDER> config.xml
+```
+

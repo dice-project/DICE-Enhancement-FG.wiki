@@ -64,6 +64,5 @@ Input data files are specified either using JSON files (.json extension) or MATL
 
 The easiest way to specify each dataset is a MATLAB cell array. However, users without a MATLAB license can either use [[GNU octave | https://www.gnu.org/software/octave/]] or specify the dataset using JSON. A detailed description of the requires data structure is provided in the [[Input Data Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Input-Data.pdf]].
 
-## Credits
-Giuliano Casale, Imperial College London
-Weikun Wang, Imperial College London
+## Contact
+Maintainer: Giuliano Casale, Imperial College London: g.casale _AT_ imperial.ac.uk

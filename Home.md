@@ -53,10 +53,6 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 </DICE-FG>
 ```
 where '...' need to be replaced by concrete values. The following table specifies the allowed parameter values:
-| Parameter Name | Description |
-| --- | --- |
-| verbose | Controls the verbose level of the tool, allowed values:
-* 0: silent
-* 1: normal
-* 2: debug
-|
+| Parameter Name | Description | Values |
+| --- | --- | --- |
+| verbose | Controls the verbose level of the tool | 0: silent, 1: normal, 2: debug |

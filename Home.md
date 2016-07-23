@@ -49,7 +49,7 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
     </metric>
 </DICE-FG>
 ```
-where '...' need to be replaced by concrete values. A list of parameters and their permitted values can be found in [[DICE deliverable D4.5|http://www.dice-h2020.eu/deliverables/]].
+where '...' need to be replaced by concrete values. A list of parameters and their permitted values can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 
 Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
 ```
@@ -62,4 +62,4 @@ Input data files are specified either using JSON files (.json extension) or MATL
 * **Resource dataset**: measurements associated to a given resource, e.g., utilization at VM 1. 
 * **Graph dataset**: measurements arising to a network of connected resources, e.g., end-to-end latency in distributed application.
 
-The easiest way to specify each dataset is a MATLAB cell array. However, users without a MATLAB license can either use [[GNU octave | https://www.gnu.org/software/octave/]] or specify the dataset using JSON.
+The easiest way to specify each dataset is a MATLAB cell array. However, users without a MATLAB license can either use [[GNU octave | https://www.gnu.org/software/octave/]] or specify the dataset using JSON. A detailed description of the requires data structure is provided in the [[Input Data Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Input-Data.pdf]].

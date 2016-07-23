@@ -52,7 +52,4 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
     </metric>
 </DICE-FG>
 ```
-where '...' need to be replaced by concrete values. The following table specifies the allowed parameter values:
-| Parameter Name | Description | Values |
-| --- | --- | --- |
-| verbose | Controls the verbose level of the tool | 0: silent, 1: normal, 2: debug |
+where '...' need to be replaced by concrete values. A list of parameters can be found in DICE deliverable report D4.5.

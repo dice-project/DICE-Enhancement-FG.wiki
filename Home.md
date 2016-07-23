@@ -1,4 +1,4 @@
-# DICE Enhancement Tools - FG Module
+# DICE Enhancement Tools - FG Module (DICE-FG)
 
 ## Introduction
 The Filling-the-Gap (FG) module of the DICE Enhancement Tool is designed to achieve the following objectives:
@@ -33,3 +33,25 @@ Similarly, a demo for the fitting routines is run using
 ./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
 ```
 
+## Specifying a new analysis
+DICE-FG analyses are entirely specified using a **XML configuration file** provided in input to run_dicefg.sh script. The general structure of the configuration file is as follows
+```
+<?xml version="1.0" encoding="utf-8"?>
+<DICE-FG>   
+    <verbose>...</verbose>
+    <metric>
+        <method>...</method>
+        <parameter name='...' value='...' />
+    </metric>
+...
+    <metric>
+...
+    </metric>
+</DICE-FG>
+```
+
+
+| Name | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |

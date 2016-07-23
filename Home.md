@@ -50,3 +50,5 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 </DICE-FG>
 ```
 where '...' need to be replaced by concrete values. A list of parameters and their permitted values can be found in [[DICE deliverable D4.5|http://www.dice-h2020.eu/deliverables/]].
+
+Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown above to carry out the FG analysis. 

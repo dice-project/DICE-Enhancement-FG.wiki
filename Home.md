@@ -12,7 +12,7 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 * **DICE-FG Analyzer**: The DICE-FG Analyzer executes the statistical methods necessary to obtain the estimates of the performance models parameters, relying on the monitoring information available on the input files. 
 * **DICE-FG Actuator**: The DICE-FG Actuator updates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
 
-## Pre-requisites
+## Prerequisites
 * Ubuntu 12.04 or later.
 * [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR), version 7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
 

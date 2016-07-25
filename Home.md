@@ -19,6 +19,7 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 ## Prerequisites
 * Windows or Linux. DICE-FG is tested on Windows 10 and Ubuntu 12.04.
 * [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR) R2016a. This is a royalty-free runtime that does _not_ require owning a Matlab license. 
+* For running the scripts within MATLAB, you also need the [JSONlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) 
 
 ## Getting started
 First of all let's checkout DICE-FG and get into the main directory:

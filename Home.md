@@ -18,7 +18,7 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 
 ## Prerequisites
 * Ubuntu 12.04 or later.
-* [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR), version 7.17 (R2012a). This is a royalty-free runtime that does _not_ require owning a Matlab license. 
+* [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR) R2016a. This is a royalty-free runtime that does _not_ require owning a Matlab license. 
 
 ## Getting started
 First of all let's checkout DICE-FG and get into the main directory:

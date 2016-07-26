@@ -29,35 +29,29 @@ cd DICE-Enhancement-FG/trunk/
 ```
 We can launch a demo of the estimation routines using
 ```
-./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_est.xml
+./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml
 ```
 where MCR_FOLDER needs to be replaced with the installation folder of the MCR; more details can be found in the _readme.txt_ file under the _bin\_ folder.
 
 Similarly, a demo for the fitting routines is run using
 ```
-./bin/run_dicefg.sh <MCR_FOLDER> ./regression/test1/configuration_test_fit.xml
+./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_fit.xml
 ```
 ## Defining a new analysis
 DICE-FG analyses are entirely specified using a **XML configuration file** provided as an command line parameter to _run_dicefg.sh_ script. The general structure of the configuration file is as follows (call it _config.xml_)
 ```
 <?xml version="1.0" encoding="utf-8"?>
-<DICE-FG>   
-    <verbose>...</verbose>
-    <metric>
-        <method>...</method>
-        <parameter name='...' value='...' />
-    </metric>
-    ...
-    <metric>
-        ...
-    </metric>
-</DICE-FG>
+<fg>   
+    <configuration>...</configuration>
+    <dataset>...</dataset>
+    <resource>...</resource>
+</fg>
 ```
-where '...' need to be replaced by concrete values. A list of parameters and their possible values can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
+where '...' needs to be replaced by an element tree. A detailed description can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 
 Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
 ```
-./bin/run_dicefg.sh <MCR_FOLDER> config.xml
+./bin/run_dicefg.sh MCR_FOLDER config.xml
 ```
 
 ## Creating an input data file

@@ -22,7 +22,7 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 * For running the scripts within MATLAB, you also need the [JSONlab toolbox](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files).
 
 ## Getting started
-First of all let's checkout DICE-FG and get into the main directory:
+Check out DICE-FG and get into the main directory:
 ```
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/

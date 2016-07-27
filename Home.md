@@ -23,8 +23,8 @@ The logical components of the DICE-FG tool are the **Analyzer** and the **Actuat
 For users interested in running the source scripts within MATLAB, additional requirements are:
 * MATLAB 2012a or later
 * MATLAB Statistics and Machine Learning toolbox
+* MATLAB Curve Fitting toolbox is an optional prerequiste that may improve the fitting quality on some datasets
 * [JSONlab](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) toolbox
-* MATLAB Curve Fitting toolbox is an optional dependence that may improve the fitting quality on some datasets
 
 ## Getting started
 Check out DICE-FG and get into the main directory:

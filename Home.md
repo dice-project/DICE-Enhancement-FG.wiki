@@ -44,7 +44,7 @@ Similarly, the following command runs a demo of the fitting routines:
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_fit.xml
 ```
 ## Defining a new analysis
-DICE-FG analyses are entirely specified using a **XML configuration file** provided as an command line parameter to _run_dicefg.sh_ script. The general structure of the configuration file is as follows (call it _config.xml_)
+DICE-FG analyses are entirely specified using a **XML configuration file** provided as a command line parameter to _run_dicefg.sh_ script. The general structure of the configuration file is as follows (call it _config.xml_)
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <fg>   
@@ -53,12 +53,15 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
     <analysis>...</analysis>
 </fg>
 ```
-where '...' needs to be replaced by an element tree. A detailed description can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
+where '...' needs to be replaced by an element tree. 
 
-Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
+Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example
 ```
 ./bin/run_dicefg.sh MCR_FOLDER config.xml
 ```
+### <configuration> tree
+
+Test
 
 ## Creating an input data file
 

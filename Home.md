@@ -57,6 +57,29 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 ```
 where '...' needs to be replaced by an element tree. The configuration tree specifies the general FG configuration, the dataset tree specifies the input data, and each analysis tree(s) defines a run of FG with a specific estimation or fitting algorithm.
 
+<center>
+| *Parameter* | *Value*     |
+| --------- | --------- | 
+| Verbose   | 0: silent |
+|    | 1: normal |
+|    | 2: debug |
+</center>
+
+<center>
+| *Parameter* | *Value*     |
+| --------- | --------- | 
+| StartTime   | start timestamp |
+| EndTime   | end timestamp |
+| ResourceList   | path to JSON or MAT file |
+| ResourceDataFile   | path to JSON or MAT file |
+| ResourceClassList   | path to JSON or MAT file |
+| SystemDataFile   | path to JSON or MAT file |
+| SystemClassList   | path to JSON or MAT file |
+| Technology   | agnostic |
+|              | hadoop |
+| TechnologyInfo   | path to JSON or MAT file |
+</center>
+
 More details can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 
 Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type

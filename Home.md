@@ -50,10 +50,14 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 <fg>   
     <configuration>...</configuration>
     <dataset>...</dataset>
-    <analysis>...</analysis>
+    <analysis algorithm="..." flags="...">...</analysis>
+	...
+    <analysis algorithm="..." flags="...">...</analysis>
 </fg>
 ```
-where '...' needs to be replaced by an element tree. More details can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
+where '...' needs to be replaced by an element tree. The configuration tree specifies the general FG configuration, the dataset tree specifies the input data, and each analysis tree(s) defines a run of FG with a specific estimation or fitting algorithm.
+
+More details can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 
 Once the XML configuration file is created, the *run_dicefg.sh* script can be run as shown in the previous section to carry out the FG analysis. For example, if the configuration is stored in *config.xml* we can simply type
 ```

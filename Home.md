@@ -7,11 +7,13 @@ The Filling-the-Gap (FG) module of the DICE Enhancement Tool is designed to achi
 * Annotate results in UML models.
 * Acquire data via JSON files, either user-specified or obtained from the DICE monitoring platforms (D-MON).
 
-[//]: #A high-level overview of the tool architecture is given in the figure below:
-[//]: #![DICE-FG Architecture](https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/dice-fg-arch.png)
-[//]: #The logical components of the architecture are as follows:
-[//]: #* **DICE-FG Analyzer**: The DICE-FG Analyzer executes the statistical methods necessary to obtain the estimates of the performance models parameters, relying on the monitoring information available on the input files. 
-[//]: #* **DICE-FG Actuator**: The DICE-FG Actuator updates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
+A high-level overview of the tool architecture is given in the figure below:
+
+![DICE-FG Architecture](https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/dice-fg-arch.png)
+
+The logical components of the DICE-FG tool are as follows:
+* **DICE-FG Analyzer**: Executes the statistical methods necessary to obtain the estimates of the performance models parameters, relying on the monitoring information available on the input files. 
+* **DICE-FG Actuator**: Annotates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
 
 ## Prerequisites
 * Windows or Linux. (DICE-FG has been tested on Windows 10 and Ubuntu 12.04.)

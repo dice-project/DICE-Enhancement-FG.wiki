@@ -48,16 +48,29 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <fg>   
-    <configuration>...</configuration>
-    <dataset>...</dataset>
-    <analysis algorithm="..." flags="...">...</analysis>
-	...
-    <analysis algorithm="..." flags="...">...</analysis>
+    <configuration>
+		<parameter type='...' value='...'>	
+		...
+	</configuration>
+    <dataset>
+		<parameter type='...' value='...'>
+		...
+	</dataset>
+    <analysis>
+		<parameter type='...' value='...'>
+		...
+		<resource value='...'>
+			<output>
+				<parameter type='...' value='...'>
+				...
+			</output>
+		</resource>
+	</analysis>
 </fg>
 ```
 where '...' needs to be replaced by an element tree. The configuration tree specifies the general FG configuration, the dataset tree specifies the input data, and each analysis tree(s) defines a run of FG with a specific estimation or fitting algorithm.
 
-<center>
+## Configuration tree
 
 | *Parameter* | *Value*     |
 | --------- | --------- | 
@@ -65,8 +78,7 @@ where '...' needs to be replaced by an element tree. The configuration tree spec
 |    | 1: normal |
 |    | 2: debug |
 
-</center>
-
+## Dataset tree
 
 | *Parameter* | *Value*     |
 | --------- | --------- | 
@@ -81,6 +93,11 @@ where '...' needs to be replaced by an element tree. The configuration tree spec
 |              | hadoop |
 | TechnologyInfo   | path to JSON or MAT file |
 
+## Algorithm tree
+
+| *Parameter* | *Value*     |
+| --------- | --------- | 
+| Verbose   | 0: silent |
 
 More details can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].
 

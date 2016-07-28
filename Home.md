@@ -24,6 +24,7 @@ Binary distribution:
 Source distribution:
 * MATLAB 2012a or later
 * MATLAB Statistics and Machine Learning toolbox
+* MATLAB Optimization toolbox
 * [JSONlab](https://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) toolbox
 
 ## Getting started
@@ -32,11 +33,11 @@ Check out DICE-FG and get into the main directory:
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/
 ```
-We can launch a demo of the estimation routines using
+The following command runs a demo of the estimation algorithms:
 ```
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml
 ```
-where MCR_FOLDER needs to be replaced with the installation folder of the MCR; more details can be found in the _readme.txt_ file under the _bin\_ folder.
+where MCR_FOLDER needs to be replaced with the installation folder of the MCR. See _bin\readme.txt_ for additional information.
 
 Similarly, a demo for the fitting routines is run using
 ```

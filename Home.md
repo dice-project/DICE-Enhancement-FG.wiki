@@ -49,7 +49,7 @@ DICE-FG analyses are entirely specified using a **XML configuration file** provi
 <fg>   
     <configuration>...</configuration>
     <dataset>...</dataset>
-    <resource>...</resource>
+    <analysis>...</analysis>
 </fg>
 ```
 where '...' needs to be replaced by an element tree. A detailed description can be found in the [[Configuration XML Manual | https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/DICE-FG-Configuration-XML.pdf]].

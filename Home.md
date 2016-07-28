@@ -16,10 +16,12 @@ The logical components of the DICE-FG tool are as follows:
 * **DICE-FG Actuator**: Annotates in the UML model the parameters of the models, e.g., resource demands, think times, etc., which are obtained from the DICE-FG Analyzer.
 
 ## Prerequisites
-* Windows or Linux. (DICE-FG has been tested on Windows 10 and Ubuntu 12.04.)
+
+For binaries:
+* Windows 10, Ubuntu 12.04, or later.
 * [[Matlab Compiler Runtime|http://www.mathworks.com/products/compiler/mcr/]] (MCR) R2016a. This is a royalty-free runtime that does _not_ require owning a Matlab license. 
 
-For users interested in running the source scripts within MATLAB, additional requirements are:
+For running the source scripts within MATLAB:
 * MATLAB 2012a or later
 * MATLAB Statistics and Machine Learning toolbox
 * MATLAB Curve Fitting toolbox is an optional prerequiste that may improve the fitting quality on some datasets

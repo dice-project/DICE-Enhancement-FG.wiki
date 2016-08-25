@@ -16,7 +16,7 @@ Create a directory for FG. Then run from that directory:
 
 The source files are now available under _./trunk/_. To compile run
 
-``cd trunk``
-``compile_dicefg``
+``cd trunk\\
+  compile_dicefg``
 
 This will generate a _dicefg_ binary (Linux) or a _dicefg.exe_ binary (Windows). See the [Getting Started](Getting-Started) section for usage instructions.

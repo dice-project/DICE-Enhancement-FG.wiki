@@ -3,13 +3,25 @@ Check out DICE-FG:
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/
 ```
+### Linux
 Run a demo of the estimation algorithms:
 ```
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml
 ```
 where MCR_FOLDER needs to be replaced with the installation folder of the MCR. See _bin\readme.txt_ for additional information.
 
-Similarly, the following command runs a demo of the fitting routines:
+Run a demo of the fitting routines:
+```
+./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_fit.xml
+```
+### Windows 10 or later
+Run a demo of the estimation algorithms:
+```
+./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml
+```
+where MCR_FOLDER needs to be replaced with the installation folder of the MCR. See _bin\readme.txt_ for additional information.
+
+Run a demo of the fitting routines:
 ```
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_fit.xml
 ```

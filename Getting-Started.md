@@ -1,6 +1,7 @@
-Check out DICE-FG:
+## Run the DICE-FG demos
+
+Got to the DICE-FG directory:
 ```
-svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/
 ```
 ### Linux

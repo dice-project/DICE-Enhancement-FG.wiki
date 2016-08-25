@@ -1,0 +1,6 @@
+* [Home](https://github.com/dice-project/DICE-Enhancement-FG/wiki)
+* [Prerequisites](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Prerequisites)
+* [Installation](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Installation)
+* [Getting Started](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started)
+* [Links and References](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Links-and-References)
+* [Changelog](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Changelog)

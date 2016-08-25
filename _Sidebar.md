@@ -4,3 +4,4 @@
 * [Getting Started](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Getting-Started)
 * [Links and References](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Links-and-References)
 * [Changelog](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Changelog)
+* [Troubleshooting](https://github.com/dice-project/DICE-Enhancement-FG/wiki/Troubleshooting)

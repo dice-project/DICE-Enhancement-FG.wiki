@@ -1,4 +1,4 @@
-Check out DICE-FG and go to the FG directory:
+Check out DICE-FG:
 ```
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/

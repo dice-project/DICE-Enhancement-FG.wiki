@@ -1,6 +1,6 @@
 ### Binary installation
 
-Create a directory for FG. Then type from that directory:
+Create a directory for FG. Then run from that directory:
 
 ``svn co https://github.com/dice-project/DICE-Enhancement-FG/trunk/bin``
 
@@ -10,7 +10,7 @@ See the [Getting Started](Getting-Started) section for usage instructions.
 
 ### Sources installation and compilation
 
-Create a directory for FG. Then type from that directory:
+Create a directory for FG. Then run from that directory:
 
 ``svn co https://github.com/dice-project/DICE-Enhancement-FG/trunk``
 

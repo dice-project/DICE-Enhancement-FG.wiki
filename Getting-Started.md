@@ -4,7 +4,7 @@ Got to the DICE-FG directory:
 ```
 cd DICE-Enhancement-FG/trunk/
 ```
-### Linux
+### Ubuntu Linux 12.04
 Run a demo of the estimation algorithms:
 ```
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml

@@ -1,1 +1,1 @@
-## 0.1.0 Initial release version
+## 2.3.0 Initial DICE release version

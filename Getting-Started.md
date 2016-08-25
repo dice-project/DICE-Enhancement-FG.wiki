@@ -3,7 +3,7 @@ Check out DICE-FG:
 svn co https://github.com/dice-project/DICE-Enhancement-FG
 cd DICE-Enhancement-FG/trunk/
 ```
-The following command runs a demo of the estimation algorithms:
+Run a demo of the estimation algorithms:
 ```
 ./bin/run_dicefg.sh MCR_FOLDER ./regression/test1/configuration_test_est.xml
 ```

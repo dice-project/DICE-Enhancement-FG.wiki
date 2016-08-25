@@ -16,7 +16,7 @@ Create a directory for FG. Then run from that directory:
 
 The source files are now available under _./trunk/_. To compile run
 ```
-cd trunk
+cd trunk/bin
 compile_dicefg
 ```
 
